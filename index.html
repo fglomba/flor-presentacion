@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Profile Card</title>
+
+    <!-- Google Fonts - Material Design Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Contenedor principal con efecto fade-in -->
+    <div class="container fade-in">
+      <!-- Tarjeta de perfil principal -->
+      <div class="profile-card">
+        <!-- Sección de información personal -->
+        <div class="profile-header">
+          <!-- FOTO DE PERFIL - MODIFICAR AQUÍ -->
+          <div class="profile-image-container">
+            <img src="fotocard.jpeg" alt="fotocard" class="profile-image" />
+          </div>
+
+          <!-- INFORMACIÓN PERSONAL - MODIFICAR AQUÍ -->
+          <div class="profile-info">
+            <h1 class="profile-name">Florencia Belen</h1>
+            <h2 class="profile-lastname">Glomba</h2>
+            <div class="profile-details">
+              <p class="profile-age">Edad: 24 años</p>
+              <p class="profile-location">📍 Posadas, Misiones</p>
+              <p class="profile-career">🎓 Comunicación Digital</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-section highlight">
+          <h3 class="section-title">
+            <span class="material-icons">psychology</span>
+            Habilidades
+          </h3>
+
+         <div class="skills-container">
+
+  <div class="skill-item">
+    <span class="skill-name">Coaching</span>
+    <div class="skill-bar">
+      <div class="skill-level coaching"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Diseño</span>
+    <div class="skill-bar">
+      <div class="skill-level diseno"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Redes sociales</span>
+    <div class="skill-bar">
+      <div class="skill-level redes"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Comunicación</span>
+    <div class="skill-bar">
+      <div class="skill-level comunicacion"></div>
+    </div>
+  </div>
+
+</div>
+
+        <div class="favorites-section">
+          <h3 class="section-title">
+            <span class="material-icons">movie</span>
+            Películas Favoritas
+          </h3>
+
+          <!-- PELÍCULAS FAVORITAS - MODIFICAR AQUÍ -->
+          <div class="favorites-list">
+            <div class="favorite-item">1. Comer, rezar, amar</div>
+            <div class="favorite-item">2. Into the Wild</div>
+            <div class="favorite-item">3. Lucy</div>
+          </div>
+        </div>
+
+        <!-- Sección de discos favoritos -->
+
+        <div class="favorites-section">
+          <h3 class="section-title">
+            <span class="material-icons">music_note</span>
+            Discos Favoritos
+          </h3>
+
+          <!-- DISCOS FAVORITOS - MODIFICAR AQUÍ -->
+          <div class="favorites-list">
+            <div class="favorite-item">1. I miss you, beele</div>
+            <div class="favorite-item">2. Usted señalemelo</div>
+            <div class="favorite-item">3. Contra todo pronostico, Lia Kali</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer con información adicional -->
+      <footer class="footer">
+        <p>✨ Personal Profile Card - Creado con Material Design</p>
+      </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
